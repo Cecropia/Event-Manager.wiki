@@ -1,0 +1,1 @@
+Sometimes we need to authenticate the requests outgoing from the event manager to other services in some way. EventManager already provides some authentication methods implemented out of the box that you can use.
