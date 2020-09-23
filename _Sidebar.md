@@ -1,1 +1,3 @@
 - [Home](https://github.com/Cecropia/Event-Manager/wiki)
+- [Authentication methods](https://github.com/Cecropia/Event-Manager/wiki/Authentication-Methods)
+  - [Custom Authentication Adapter](https://github.com/Cecropia/Event-Manager/wiki/Custom-Authentication-Adapter)
