@@ -2,7 +2,7 @@ Sometimes we need to authenticate the requests outgoing from the event manager t
 
 For the moment, the existing implementations are:
 
-- None auth
-- Basic auth
-- OAuth client password
+- [None auth](https://github.com/Cecropia/Event-Manager/wiki/None-Authentication)
+- [Basic auth](https://github.com/Cecropia/Event-Manager/wiki/Basic-Authentication)
+- [OAuth client password](https://github.com/Cecropia/Event-Manager/wiki/OAuth-Client-Password-Authenticatoin)
 - [Custom auth adapter](https://github.com/Cecropia/Event-Manager/wiki/Custom-Authentication-Adapter)
