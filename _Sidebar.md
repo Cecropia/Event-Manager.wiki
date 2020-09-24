@@ -12,4 +12,4 @@
   - [[None auth]]
   - [[Basic auth]]
   - [[OAuth client password]]
-  - [[Custom auth adapter]]
+  - [[Custom Authentication Adapter]]
