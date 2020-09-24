@@ -1,15 +1,15 @@
-- [Home](https://github.com/Cecropia/Event-Manager/wiki)
-- [Usage](https://github.com/Cecropia/Event-Manager/wiki/Usage)
-- [Concepts](https://github.com/Cecropia/Event-Manager/wiki/EM-Concepts)
-  - [EventDispatcher](https://github.com/Cecropia/Event-Manager/wiki/Concept-EventDispatcher)
-  - [Queue](https://github.com/Cecropia/Event-Manager/wiki/Concept-Queue)
-  - [Subscriber](https://github.com/Cecropia/Event-Manager/wiki/Concept-Subscriber)
-  - [Subscription](https://github.com/Cecropia/Event-Manager/wiki/Concept-Subscription)
-  - [SubscriberConfig](https://github.com/Cecropia/Event-Manager/wiki/Concept-SubscriberConfig)
-  - [QueueItem](https://github.com/Cecropia/Event-Manager/wiki/Concept-QueueItem)
-  - [CustomAuthProviderRegistry](https://github.com/Cecropia/Event-Manager/wiki/Concept-CustomAuthProviderRegistry)
-- [Authentication methods](https://github.com/Cecropia/Event-Manager/wiki/Authentication-Methods)
-  - [None auth](https://github.com/Cecropia/Event-Manager/wiki/None-Authentication)
-  - [Basic auth](https://github.com/Cecropia/Event-Manager/wiki/Basic-Authentication)
-  - [OAuth client password](https://github.com/Cecropia/Event-Manager/wiki/OAuth-Client-Password-Authenticatoin)
-  - [Custom auth adapter](https://github.com/Cecropia/Event-Manager/wiki/Custom-Authentication-Adapter)
+- [[Home]]
+- [[Usage]]
+- [[Concepts]]
+  - [[EventDispatcher]]
+  - [[Queue]]
+  - [[Subscriber]]
+  - [[Subscription]]
+  - [[SubscriberConfig]]
+  - [[QueueItem]]
+  - [[CustomAuthProviderRegistry]]
+- [[Authentication methods]]
+  - [[None auth]]
+  - [[Basic auth]]
+  - [[OAuth client password]]
+  - [[Custom auth adapter]]
