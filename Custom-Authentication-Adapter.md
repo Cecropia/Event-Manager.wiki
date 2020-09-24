@@ -4,6 +4,8 @@ The `Subscription` instance passed to the custom authentication provider is a de
 
 You can use `EventDispatcher.customAuthProviderRegistry.AddAuthProvider(string name, Action<HttpRequestMessage, Subscription> action)` to subscribe an _action_ as provider, with specified _name_.
 
+You can see the documentation for the `CustomAuthAdapter` [here](https://cecropia.github.io/Event-Manager/class_event_manager_1_1_business_logic_1_1_entities_1_1_auth_1_1_custom_auth_adapter.html), and the documentation for the `Entities.CustomAuthProviderRegistry` class [here](https://cecropia.github.io/Event-Manager/class_event_manager_1_1_business_logic_1_1_entities_1_1_custom_auth_provider_registry.html).
+
 
 ## Error handling on the provider side (the _host_)
 
