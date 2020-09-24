@@ -2,6 +2,9 @@ This uses the authentication provider registry to obtain a callable method that 
 
 The `Subscription` instance passed to the custom authentication provider is a deep copy, so any changes made to it are not passed back to the EventManager.
 
+You can use `EventDispatcher.customAuthProviderRegistry.AddAuthProvider(string name, Action<HttpRequestMessage, Subscription> action)` to subscribe an _action_ as provider, with specified _name_.
+
+
 ## Error handling on the provider side (the _host_)
 
 If an error occurs while executing the provider then the host is responsible for catching this error and throwing an `EventManager.BusinessLogic.Entities.Exceptions.CustomAuthFailureException`. The EventManager Custom Auth Adapter will catch exceptions of this type and will simply log the error and queue the event to be resent. This also means that the custom auth provider method should be idempotent since it can be executed more than once for the same event.
