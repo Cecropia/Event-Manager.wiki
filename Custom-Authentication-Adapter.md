@@ -1,1 +1,9 @@
 This uses the authentication provider registry to obtain a callable method that should accept a `HttpRequestMessage` and `Subscription`. This method is called just before the request message is sent. The method is free to change the request message instance as it sees fit (eg, by adding a custom header). Once this method ends, the modified request is sent to the external service. 
+
+The `Subscription` instance passed to the custom authentication provider is a deep copy, so any changes made to it are not passed back to the EventManager.
+
+## Error handling on the provider side (the _host_)
+
+If an error occurs while executing the provider then the host is responsible for catching this error and throwing an `EventManager.BusinessLogic.Entities.Exceptions.CustomAuthFailureException`. The EventManager Custom Auth Adapter will catch exceptions of this type and will simply log the error and queue the event to be resent. This also means that the custom auth provider method should be idempotent since it can be executed more than once for the same event.
+
+If the custom auth provider method throws any other kind of exception then this will bubble up through the event manager until it reaches the top level of your application, and in most cases will be treated as an unhandled error (unless you implement some top-level error handling).
