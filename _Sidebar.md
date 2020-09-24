@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Usage]]
+  - [[Integration patterns]]
 - [[Concepts]]
   - [[EventDispatcher]]
   - [[Queue]]
