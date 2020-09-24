@@ -1,6 +1,6 @@
 This uses the authentication provider registry to obtain a callable method that should accept a `HttpRequestMessage` and `Subscription`. This method is called just before the request message is sent. The method is free to change the request message instance as it sees fit (eg, by adding a custom header). Once this method ends, the modified request is sent to the external service. 
 
-The `Subscription` instance passed to the custom authentication provider is a deep copy, so any changes made to it are not passed back to the EventManager.
+**Note** that the `Subscription` instance passed to the custom authentication provider is a reference of the actual subscription managed by the EM. So avoid doing any changes to it unless you're absolutely sure what you're doing (any changes will be reflected back to the EM and may break stuff).
 
 You can use `EventDispatcher.customAuthProviderRegistry.AddAuthProvider(string name, Action<HttpRequestMessage, Subscription> action)` to subscribe an _action_ as provider, with specified _name_.
 
