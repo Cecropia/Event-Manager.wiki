@@ -2,6 +2,7 @@
 - [[Getting started]]
   - [[Installation]]
   - [[Configuration]]
+  - [[Templates in Endpoints]]
   - [[Usage]]
   - [[Integration patterns]]
 - [[Concepts]]
