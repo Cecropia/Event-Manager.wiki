@@ -8,8 +8,7 @@ This version of OAuth authorization is called OAuthClientPassword, there will be
         "ClientId": "g2V6n_+i46jsrVMEjBf$t!68%_YyJ!gDhu",
         "ClientSecret": "g2V6n_+i46jsrVMEjBf$t!68%_YyJ!gDhu",
         "Username": "someuser@hotmail.com",
-        "Password": "testPasswrods",
-        "Token": "testtoken"
+        "Password": "testPasswrods"
     }
 }
 ```
